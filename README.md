@@ -1,0 +1,2 @@
+# Suicide-Data-Analysis-Dashboard-using-Excel-India-2001-2012-
+Description-- 📊 Suicide Data Analysis Dashboard | Excel Project <br>  This is my first Excel dashboard project where I analyzed suicide data in India (2001–2012) to identify key trends and patterns.  🔍 Key Analysis Performed: • Suicide trends by Year • Analysis by Age Group • Gender-wise distribution • State-wise comparison • Cause-wise analysis
